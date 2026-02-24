@@ -37,7 +37,7 @@ export default function Projects() {
         </div>
 
         <div className="project-image">
-          <img src="/public/Gamified.png" alt="Gamified App" />
+          <img src="/Gamified.png" alt="Gamified App" />
         </div>
       </div>
 
@@ -68,7 +68,7 @@ export default function Projects() {
         </div>
 
         <div className="project-image">
-          <img src="/public/tor.jpeg" alt="TOR Vision" />
+          <img src="/tor.jpeg" alt="TOR Vision" />
         </div>
       </div>
 
@@ -99,7 +99,7 @@ export default function Projects() {
         </div>
 
         <div className="project-image">
-          <img src="/public/market.png" alt="Marketing Dashboard" />
+          <img src="/market.png" alt="Marketing Dashboard" />
         </div>
       </div>
 
@@ -131,7 +131,7 @@ export default function Projects() {
         </div>
 
         <div className="project-image">
-          <img src="/public/retail.png" alt="Retail ML" />
+          <img src="/retail.png" alt="Retail ML" />
         </div>
       </div>
 
@@ -163,7 +163,7 @@ export default function Projects() {
         </div>
 
         <div className="project-image">
-          <img src="/public/crime.png" alt="Crime Prediction" />
+          <img src="/crime.png" alt="Crime Prediction" />
         </div>
       </div>
     </section>

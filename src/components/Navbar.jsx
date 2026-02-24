@@ -13,7 +13,7 @@ export default function Navbar() {
       <li><a href="#contact">Contact</a></li>
     </ul>
 
-    <a href="/public/MONISHA D_215_RESUME.pdf" download className="resume-btn nav-resume">
+    <a href="/MONISHA D_215_RESUME.pdf" download className="resume-btn nav-resume">
       Download Resume
     </a>
   </div>

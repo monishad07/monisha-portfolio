@@ -45,7 +45,7 @@ export default function Contact() {
         </div>
 
         {/* Resume Download */}
-        <a href="/public/MONISHA D_215_RESUME.pdf" download className="resume-btn">
+        <a href="/MONISHA D_215_RESUME.pdf" download className="resume-btn">
           <Download size={18} /> Download Resume
         </a>
       </div>

@@ -26,7 +26,7 @@ export default function Hero() {
       View Projects ↓
     </a>
 
-    <a href="/public/MONISHA D_215_RESUME.pdf" download className="btn outline">
+    <a href="/MONISHA D_215_RESUME.pdf" download className="btn outline">
       Download Resume
     </a>
 
